@@ -237,8 +237,6 @@ Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) par
 
 **Jesika Berroteran**
 - GitHub: [@Jesikab10](https://github.com/Jesikab10)
-- LinkedIn: [linkedin.com/in/jesika-berroteran](https://www.linkedin.com/in/jesika-berroteran-b16a3a32)
-- Email: jesika.berroteran@gmail.com
 
 ## 🙏 Agradecimientos
 
